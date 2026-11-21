@@ -169,3 +169,9 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+Assets/Wwise/API/Runtime/Plugins/MacCodeResources text eol=lf
+
+Assets/Wwise/API/Runtime/Plugins/Mac*.plist text eol=lf
+
+Assets/Wwise/API/Runtime/Plugins/Mac*.yml text eol=lf
