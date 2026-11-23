@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-8045842334829958937
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16bit_cannon_impact_water-003_{-8045842334829958937}
+  m_AudioClip: {fileID: 8300000, guid: ca5c8d3709c1af547a715d8fa5215b23, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3622985906632558743
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16bit_cannon_impact_water-004_{-3622985906632558743}
+  m_AudioClip: {fileID: 8300000, guid: 4157e16a42a36474997c4aceaa015a6d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &526262064867075344
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16bit_cannon_impact_water-005_{526262064867075344}
+  m_AudioClip: {fileID: 8300000, guid: ffecf94d742c7964197b4002e48f7240, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5504266816073357971
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16bit_cannon_impact_water-002_{5504266816073357971}
+  m_AudioClip: {fileID: 8300000, guid: 49b11e82081a65949b6ca6b19745fc37, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cannon Impact Water
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: -100, y: 100}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 8998465503314614302}
+  - {fileID: 5504266816073357971}
+  - {fileID: -8045842334829958937}
+  - {fileID: -3622985906632558743}
+  - {fileID: 526262064867075344}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 2
+  m_TriggerMode: 1
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 1
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &8998465503314614302
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 16bit_cannon_impact_water-001_{8998465503314614302}
+  m_AudioClip: {fileID: 8300000, guid: 802f0f6789bc0964d9a1bdcd059b7223, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
