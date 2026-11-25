@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{3E9DCCEF-761C-46CB-889B-862B70E0DC19}" SchemaVersion="133">
+	<VirtualAcoustics>
+		<WorkUnit Name="Default Work Unit" ID="{3E9DCCEF-761C-46CB-889B-862B70E0DC19}" PersistMode="Standalone"/>
+	</VirtualAcoustics>
+</WwiseDocument>
