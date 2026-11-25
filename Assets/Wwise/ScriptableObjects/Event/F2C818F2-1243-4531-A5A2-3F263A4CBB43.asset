@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0cedf84f440ba744bae0ee87ab6c65b, type: 3}
+  m_Name: F2C818F2-1243-4531-A5A2-3F263A4CBB43
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: PlayOceanWavesAmbient
+  id: 2085498301
+  guid: F2C818F2-1243-4531-A5A2-3F263A4CBB43
+  IsInUserDefinedSoundBank: 1

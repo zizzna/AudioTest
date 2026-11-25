@@ -1391,6 +1391,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="16bit_ambient_tavern" ID="{BE4992C9-69E2-4B78-A9B1-986C17C564C7}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>16bit_ambient_tavern.wav</AudioFile>
 									<MediaIDList>
