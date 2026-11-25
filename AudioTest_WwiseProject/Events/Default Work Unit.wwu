@@ -1,6 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="PlayBattleShout" ID="{D474AC42-04D7-46E5-9E79-787022770A3F}">
+					<ChildrenList>
+						<Action Name="" ID="{54AC6AEF-6799-46BE-BA1F-FDA2E1147AFE}" ShortID="147816286">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BattleShout" ID="{817B87FD-94C3-4976-AE48-77F889581DD6}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayBottleBreak" ID="{301E1FEC-A295-4A21-9E74-57EA252BB086}">
+					<ChildrenList>
+						<Action Name="" ID="{2AC23CDE-F051-4B65-8940-6318E32223DB}" ShortID="705374986">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BottleBreak" ID="{F3D1AFD1-EE00-46AC-9D58-567A9BF6B4DD}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayRudder" ID="{2B59EA33-F9C1-4E31-A89C-E70C9EA21479}">
+					<ChildrenList>
+						<Action Name="" ID="{29DE66E4-EC14-4324-9F31-435EEA122EE7}" ShortID="760109900">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ShipRudder" ID="{2E399470-A585-4D69-A034-D7C86CB782C8}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayCannonWaterImpact" ID="{A3991CF9-2A38-4AE2-970E-E4438D8883D0}">
+					<ChildrenList>
+						<Action Name="" ID="{73667228-2F1D-42AA-B0A2-9A2815916E46}" ShortID="1000113880">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CannonImpactWater" ID="{8CA757F2-8345-4EBE-B1C7-A1D2EAE5B6CA}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayCannonShipImpact" ID="{D855E6EF-1DA9-4EF1-AAC6-6B79A82063B0}">
+					<ChildrenList>
+						<Action Name="" ID="{FCF087B0-AD5D-4122-8B15-595050F1FF0E}" ShortID="865746373">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CannonImpactShip" ID="{B1162484-AFAF-4BAC-B44B-0E194A9B4ABD}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlaySwordSwoosh" ID="{CB86141B-63DF-4D58-B7E1-8DB041EB2B80}">
+					<ChildrenList>
+						<Action Name="" ID="{546D3554-38A3-42F7-8266-DE9129C176B6}" ShortID="394610264">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SwordSwoosh" ID="{E02863A3-8992-41C0-A54A-F3CE20A13A9E}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlaySwordImpact" ID="{D96859D9-14A3-446F-A642-5B4F96116D9B}">
+					<ChildrenList>
+						<Action Name="" ID="{AA3386BB-6324-456B-A5FB-EF6A839BD693}" ShortID="161534511">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SwordImpact" ID="{9F4040A8-D0D6-4E6A-9748-ACE3DADFE5E3}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayTavernAmbient" ID="{4086765B-F29B-45B5-9374-1055AD20F3BA}">
+					<ChildrenList>
+						<Action Name="" ID="{A5B80CE0-0AED-441B-A8AA-BD43030E7ED0}" ShortID="1028119329">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="16bit_ambient_tavern" ID="{DF8A0089-BE2B-4112-9B1E-8025F1DDBD7A}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayShipAmbient" ID="{4CB5805F-9731-4D4F-BAD8-CE10098F33A5}">
+					<ChildrenList>
+						<Action Name="" ID="{8B63104C-0780-47D0-B860-88C70AB2C92A}" ShortID="684455272">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="16bit_ambient_ship" ID="{E00CDCC3-3268-4909-9C97-344180C42FE8}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayOceanWavesAmbient" ID="{F2C818F2-1243-4531-A5A2-3F263A4CBB43}">
+					<ChildrenList>
+						<Action Name="" ID="{54DF83BC-368E-48CA-81F7-25B5C3C2A390}" ShortID="748975351">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="16bit_ambient_oceanwaves" ID="{490AAA3D-F580-4D58-99CC-07093688E945}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayMusic1" ID="{6E236949-47A5-4DE0-938D-E7499D1E3E20}">
+					<ChildrenList>
+						<Action Name="" ID="{0C5BCDA4-370B-4F7D-9104-369B7A5C7C57}" ShortID="851418423">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music1" ID="{F894C060-36A2-42F2-8F3B-F7785B9D24E0}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayMusic2" ID="{BCFCCDEE-D4A7-4FD3-A1C0-167CE15F76A9}">
+					<ChildrenList>
+						<Action Name="" ID="{187615B5-B93B-46EB-83FB-52FF419FA545}" ShortID="98281339">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music2" ID="{085237AA-2D88-4E99-9668-EC35BB71DFE3}" WorkUnitID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

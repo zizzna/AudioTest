@@ -1,0 +1,934 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{A6FA24A2-5F7B-4240-B169-77DA36B9C030}",
+    "Language": "SFX",
+    "Hash": "{1EFD80F1-54CE-19E6-10FF-2A8F4C8BD410}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "11779203",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music1_guitar.wav",
+      "CachePath": "BF/{BF3FDC1A-DFAA-AF40-EC9D-69B95F03725C}.wem"
+     },
+     {
+      "Id": "45821000",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-011.wav",
+      "CachePath": "F9/{F98FD440-668D-1FC0-467B-FAEE376E064E}.wem"
+     },
+     {
+      "Id": "49769628",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-016.wav",
+      "CachePath": "46/{46C855D7-3878-3022-A9A2-1339FEDE530E}.wem"
+     },
+     {
+      "Id": "61330504",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-006.wav",
+      "CachePath": "C7/{C755B964-8688-326B-6E3F-B933FE0CF0AA}.wem"
+     },
+     {
+      "Id": "63580696",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_ship-002.wav",
+      "CachePath": "B4/{B477F302-3E4B-726C-BA7A-2A9F7D262F3F}.wem"
+     },
+     {
+      "Id": "66929976",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-015.wav",
+      "CachePath": "B7/{B731E7F8-DF40-F5BA-1456-98121FD91DC3}.wem"
+     },
+     {
+      "Id": "98189114",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ship_rudder-003.wav",
+      "CachePath": "71/{71CA5B7B-44BC-4F08-3718-F8F6DA813D94}.wem"
+     },
+     {
+      "Id": "98273087",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-007.wav",
+      "CachePath": "4F/{4F9D1403-A0AE-E0BA-8D6C-72263ADBF2F6}.wem"
+     },
+     {
+      "Id": "104476605",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-002.wav",
+      "CachePath": "21/{21545CAE-6B4A-4A60-B4A0-5F6E40E791F9}.wem"
+     },
+     {
+      "Id": "109652261",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-007.wav",
+      "CachePath": "BA/{BA03C1CA-F3B8-83AE-27DA-C9DD2D153A50}.wem"
+     },
+     {
+      "Id": "115882401",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-019.wav",
+      "CachePath": "B9/{B9AB5E8E-25A3-C4C1-3184-219C49A95D6D}.wem"
+     },
+     {
+      "Id": "136300913",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-023.wav",
+      "CachePath": "AE/{AE832168-9F42-D522-D321-2B07F13516A0}.wem"
+     },
+     {
+      "Id": "140468269",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music1_strings.wav",
+      "CachePath": "B8/{B806F80E-20B0-831F-DB07-897BA1088B1D}.wem"
+     },
+     {
+      "Id": "142962596",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-021.wav",
+      "CachePath": "97/{972443E7-BADF-0361-7A2D-57F480845F62}.wem"
+     },
+     {
+      "Id": "149427541",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_ship-001.wav",
+      "CachePath": "3F/{3F9CCB4C-2B72-60AA-02D7-9BCD9D9A672A}.wem"
+     },
+     {
+      "Id": "151790256",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-006.wav",
+      "CachePath": "57/{5790D719-9A80-1B8B-75C4-561807AFE778}.wem"
+     },
+     {
+      "Id": "159203326",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-001.wav",
+      "CachePath": "73/{7354B401-BC4D-F38E-DA83-7A6553B78669}.wem"
+     },
+     {
+      "Id": "184459339",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-006.wav",
+      "CachePath": "2E/{2E74237D-794E-026B-D4E7-7B00549257FC}.wem"
+     },
+     {
+      "Id": "211500589",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music2_brass.wav",
+      "CachePath": "9D/{9D02D873-F275-561A-3D57-01C99710813A}.wem"
+     },
+     {
+      "Id": "272737174",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-007.wav",
+      "CachePath": "AE/{AE9D84C7-38E7-870D-1B0D-EA9919F51539}.wem"
+     },
+     {
+      "Id": "275944573",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-022.wav",
+      "CachePath": "79/{79E56364-B676-FD9F-8EBC-B8EB5FA2E78B}.wem"
+     },
+     {
+      "Id": "288568718",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-002.wav",
+      "CachePath": "82/{820FA6D4-149D-B5F2-50C1-BC34EFD212F0}.wem"
+     },
+     {
+      "Id": "321663584",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music2_drums.wav",
+      "CachePath": "0A/{0A03BA19-8250-D72B-9B19-71D59C1941EF}.wem"
+     },
+     {
+      "Id": "347097187",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-005.wav",
+      "CachePath": "32/{32965AF6-AB9E-1E61-F330-B0347FA04DCD}.wem"
+     },
+     {
+      "Id": "353069419",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-018.wav",
+      "CachePath": "F1/{F1F6236B-8C56-39FF-4483-A823FFE7A2C8}.wem"
+     },
+     {
+      "Id": "355516934",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-001.wav",
+      "CachePath": "CC/{CC15129F-DCD1-E951-CA12-B63896B84893}.wem"
+     },
+     {
+      "Id": "389683980",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-006.wav",
+      "CachePath": "2E/{2E7DD87A-D32A-0924-D38F-76FFCBF97354}.wem"
+     },
+     {
+      "Id": "391129792",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ambient_tavern.wav",
+      "CachePath": "5D/{5D25BCD8-1703-DF7A-7FA9-331A16332DA3}.wem"
+     },
+     {
+      "Id": "415947122",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_bottle_destroy-001.wav",
+      "CachePath": "90/{905C2C17-61D2-B566-4740-A2C174AFFBA8}.wem"
+     },
+     {
+      "Id": "420263720",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-005.wav",
+      "CachePath": "64/{64A353B1-57BE-1836-D243-672C15200B14}.wem"
+     },
+     {
+      "Id": "425760770",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-003.wav",
+      "CachePath": "FB/{FB690BB8-171B-053F-7D83-6A20BE43793C}.wem"
+     },
+     {
+      "Id": "433899388",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-010.wav",
+      "CachePath": "24/{249BD6F7-9500-137D-24C1-CB85241F5DBD}.wem"
+     },
+     {
+      "Id": "437445495",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-001.wav",
+      "CachePath": "93/{938ADF8C-025A-4B93-0E9A-7A453A261B48}.wem"
+     },
+     {
+      "Id": "459099949",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music_brass.wav",
+      "CachePath": "F6/{F6342AC9-0888-650A-9B33-B55CB1BF0F64}.wem"
+     },
+     {
+      "Id": "470779885",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-004.wav",
+      "CachePath": "FF/{FFF0940B-71E0-2443-53CE-98143DE38223}.wem"
+     },
+     {
+      "Id": "477737507",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-004.wav",
+      "CachePath": "FF/{FF32D4BF-0B0B-335A-B055-802C3F64DEF0}.wem"
+     },
+     {
+      "Id": "480789866",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-001.wav",
+      "CachePath": "A1/{A1DB29AC-3CED-EEC9-E69D-FB1F2BDFD1D3}.wem"
+     },
+     {
+      "Id": "490158808",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ship_rudder-002.wav",
+      "CachePath": "A8/{A89C693F-B72A-E13B-0A0E-261715337137}.wem"
+     },
+     {
+      "Id": "492229563",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ambient_oceanwaves.wav",
+      "CachePath": "0C/{0C120A22-796A-C040-F97F-B8741448B731}.wem"
+     },
+     {
+      "Id": "492513060",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-025.wav",
+      "CachePath": "A7/{A7575383-A51F-2870-38AF-9CE4C16651E3}.wem"
+     },
+     {
+      "Id": "494890752",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music1_woodwinds.wav",
+      "CachePath": "B5/{B5CED1F6-3EEA-8F54-6C60-23E6F8D85EF8}.wem"
+     },
+     {
+      "Id": "496035396",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-004.wav",
+      "CachePath": "F3/{F3C8DAD1-955A-FC5B-7CD5-7B4E064D7DA2}.wem"
+     },
+     {
+      "Id": "497961258",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-008.wav",
+      "CachePath": "A4/{A4068E2B-3293-E916-EEBE-2AA627DDDC66}.wem"
+     },
+     {
+      "Id": "512450421",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-014.wav",
+      "CachePath": "A7/{A7EA9DF0-9CF2-70F1-5D87-E76729CF2625}.wem"
+     },
+     {
+      "Id": "514974415",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music2_strings.wav",
+      "CachePath": "94/{94C6A76B-556E-6819-AA65-AD4874A436D5}.wem"
+     },
+     {
+      "Id": "517581143",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ambient_ship.wav",
+      "CachePath": "C9/{C9CDFB72-4AF6-5276-774C-C1F631AD3007}.wem"
+     },
+     {
+      "Id": "531558656",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-008.wav",
+      "CachePath": "11/{115572F8-90D5-9CDE-ACFB-A4E5B2A9E178}.wem"
+     },
+     {
+      "Id": "532076712",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ship_rudder-004.wav",
+      "CachePath": "4A/{4A9CEA12-FF24-7A71-F84F-7AE79631E2E6}.wem"
+     },
+     {
+      "Id": "575363412",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music1_drums.wav",
+      "CachePath": "D6/{D6191F05-885C-A6D5-F51B-4621259BB3FC}.wem"
+     },
+     {
+      "Id": "594769846",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music2_woodwinds.wav",
+      "CachePath": "78/{789D57E1-E40E-D348-D281-0DCE97316EDE}.wem"
+     },
+     {
+      "Id": "596905558",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-010.wav",
+      "CachePath": "C4/{C4A490A6-6A01-F9FC-969E-C02D4A1DAFE5}.wem"
+     },
+     {
+      "Id": "602735421",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_bottle_destroy-002.wav",
+      "CachePath": "76/{7655F34C-790B-06ED-BD77-4EA105CBA7C9}.wem"
+     },
+     {
+      "Id": "658855965",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-002.wav",
+      "CachePath": "FB/{FB3AE6BD-10E2-163E-F33B-C663D1F19E6D}.wem"
+     },
+     {
+      "Id": "661502711",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-003.wav",
+      "CachePath": "4E/{4E02070A-FD0C-3864-DE2F-48D86DD9338A}.wem"
+     },
+     {
+      "Id": "668883685",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-013.wav",
+      "CachePath": "55/{556A8676-F59B-88CD-9489-B385BFB4611C}.wem"
+     },
+     {
+      "Id": "693359385",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_ship_rudder-001.wav",
+      "CachePath": "42/{420B4BDD-80C0-5946-74FE-093AB7035255}.wem"
+     },
+     {
+      "Id": "706684736",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-009.wav",
+      "CachePath": "E1/{E16FC62D-A254-F5F5-4D01-37530AD2D6BC}.wem"
+     },
+     {
+      "Id": "743097067",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-009.wav",
+      "CachePath": "64/{645FBBCC-EF82-A048-184F-44C37A54BC48}.wem"
+     },
+     {
+      "Id": "745055315",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_music2_choir.wav",
+      "CachePath": "B9/{B9180C2F-CCBD-ADE3-E29D-18A7BF077193}.wem"
+     },
+     {
+      "Id": "749717322",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-005.wav",
+      "CachePath": "2E/{2E740A63-3BE1-656F-3E33-421EE428370A}.wem"
+     },
+     {
+      "Id": "780209697",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_swoosh-004.wav",
+      "CachePath": "51/{51191D98-153C-B2B9-E01A-B5D012BE2925}.wem"
+     },
+     {
+      "Id": "814470038",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-020.wav",
+      "CachePath": "BD/{BD791FB9-C870-B3ED-4190-328FBA98693A}.wem"
+     },
+     {
+      "Id": "869866462",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_battle_shout-002.wav",
+      "CachePath": "18/{18A52ABC-DD04-EC6D-0E58-7A7509F802FC}.wem"
+     },
+     {
+      "Id": "904969000",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_ship-003.wav",
+      "CachePath": "77/{7734BEE7-1FD9-DA60-9225-B2A4F872139E}.wem"
+     },
+     {
+      "Id": "932142228",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-012.wav",
+      "CachePath": "83/{83957DEA-D9B6-E664-0FB1-3BE4B8864D15}.wem"
+     },
+     {
+      "Id": "951407262",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-017.wav",
+      "CachePath": "F6/{F650809A-ECBA-AD29-AD87-37A7602CA081}.wem"
+     },
+     {
+      "Id": "958448697",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-011.wav",
+      "CachePath": "C4/{C4DB63BB-072D-A56D-7EAD-C74449B3DECF}.wem"
+     },
+     {
+      "Id": "962543201",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-005.wav",
+      "CachePath": "88/{88C4C16B-EC32-E71A-00A1-804B023D8081}.wem"
+     },
+     {
+      "Id": "1037301416",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_cannon_impact_water-003.wav",
+      "CachePath": "BD/{BDC50062-4F64-4990-CB52-72A2EEEE1889}.wem"
+     },
+     {
+      "Id": "1066782567",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-024.wav",
+      "CachePath": "DA/{DA271296-208E-ECC5-88F3-DD1790F5C55C}.wem"
+     },
+     {
+      "Id": "1070646873",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "16bit_sword_impact-003.wav",
+      "CachePath": "B0/{B06F24CD-F8C4-9E84-B8C9-DB3CDCAC58EA}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2899011112",
+      "Name": "PlayBattleShout",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayBattleShout",
+      "GUID": "{D474AC42-04D7-46E5-9E79-787022770A3F}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.048125",
+      "DurationMax": "3.9753542",
+      "MediaRefs": [
+       {
+        "Id": "45821000"
+       },
+       {
+        "Id": "98273087"
+       },
+       {
+        "Id": "184459339"
+       },
+       {
+        "Id": "347097187"
+       },
+       {
+        "Id": "433899388"
+       },
+       {
+        "Id": "470779885"
+       },
+       {
+        "Id": "480789866"
+       },
+       {
+        "Id": "497961258"
+       },
+       {
+        "Id": "661502711"
+       },
+       {
+        "Id": "706684736"
+       },
+       {
+        "Id": "869866462"
+       }
+      ]
+     },
+     {
+      "Id": "134403036",
+      "Name": "PlayBottleBreak",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayBottleBreak",
+      "GUID": "{301E1FEC-A295-4A21-9E74-57EA252BB086}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.2206042",
+      "DurationMax": "2.8995833",
+      "MediaRefs": [
+       {
+        "Id": "415947122"
+       },
+       {
+        "Id": "602735421"
+       }
+      ]
+     },
+     {
+      "Id": "926497468",
+      "Name": "PlayCannonShipImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayCannonShipImpact",
+      "GUID": "{D855E6EF-1DA9-4EF1-AAC6-6B79A82063B0}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.7499375",
+      "DurationMax": "4.5401874",
+      "MediaRefs": [
+       {
+        "Id": "63580696"
+       },
+       {
+        "Id": "149427541"
+       },
+       {
+        "Id": "904969000"
+       }
+      ]
+     },
+     {
+      "Id": "1029812115",
+      "Name": "PlayCannonWaterImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayCannonWaterImpact",
+      "GUID": "{A3991CF9-2A38-4AE2-970E-E4438D8883D0}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.2595208",
+      "DurationMax": "4.221229",
+      "MediaRefs": [
+       {
+        "Id": "61330504"
+       },
+       {
+        "Id": "104476605"
+       },
+       {
+        "Id": "355516934"
+       },
+       {
+        "Id": "477737507"
+       },
+       {
+        "Id": "749717322"
+       },
+       {
+        "Id": "1037301416"
+       }
+      ]
+     },
+     {
+      "Id": "1404211869",
+      "Name": "PlayMusic1",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayMusic1",
+      "GUID": "{6E236949-47A5-4DE0-938D-E7499D1E3E20}",
+      "DurationType": "OneShot",
+      "DurationMin": "15.381684",
+      "DurationMax": "15.381684",
+      "MediaRefs": [
+       {
+        "Id": "11779203"
+       },
+       {
+        "Id": "140468269"
+       },
+       {
+        "Id": "459099949"
+       },
+       {
+        "Id": "494890752"
+       },
+       {
+        "Id": "575363412"
+       }
+      ]
+     },
+     {
+      "Id": "1404211870",
+      "Name": "PlayMusic2",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayMusic2",
+      "GUID": "{BCFCCDEE-D4A7-4FD3-A1C0-167CE15F76A9}",
+      "DurationType": "OneShot",
+      "DurationMin": "56.007874",
+      "DurationMax": "56.007874",
+      "MediaRefs": [
+       {
+        "Id": "211500589"
+       },
+       {
+        "Id": "321663584"
+       },
+       {
+        "Id": "514974415"
+       },
+       {
+        "Id": "594769846"
+       },
+       {
+        "Id": "745055315"
+       }
+      ]
+     },
+     {
+      "Id": "2085498301",
+      "Name": "PlayOceanWavesAmbient",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayOceanWavesAmbient",
+      "GUID": "{F2C818F2-1243-4531-A5A2-3F263A4CBB43}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "492229563"
+       }
+      ]
+     },
+     {
+      "Id": "3091322637",
+      "Name": "PlayRudder",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayRudder",
+      "GUID": "{2B59EA33-F9C1-4E31-A89C-E70C9EA21479}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.53025",
+      "DurationMax": "3.0434167",
+      "MediaRefs": [
+       {
+        "Id": "98189114"
+       },
+       {
+        "Id": "490158808"
+       },
+       {
+        "Id": "532076712"
+       },
+       {
+        "Id": "693359385"
+       }
+      ]
+     },
+     {
+      "Id": "1918856603",
+      "Name": "PlayShipAmbient",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayShipAmbient",
+      "GUID": "{4CB5805F-9731-4D4F-BAD8-CE10098F33A5}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "517581143"
+       }
+      ]
+     },
+     {
+      "Id": "2042090508",
+      "Name": "PlaySwordImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlaySwordImpact",
+      "GUID": "{D96859D9-14A3-446F-A642-5B4F96116D9B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.3604167",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "49769628"
+       },
+       {
+        "Id": "66929976"
+       },
+       {
+        "Id": "115882401"
+       },
+       {
+        "Id": "136300913"
+       },
+       {
+        "Id": "142962596"
+       },
+       {
+        "Id": "151790256"
+       },
+       {
+        "Id": "159203326"
+       },
+       {
+        "Id": "272737174"
+       },
+       {
+        "Id": "275944573"
+       },
+       {
+        "Id": "353069419"
+       },
+       {
+        "Id": "492513060"
+       },
+       {
+        "Id": "496035396"
+       },
+       {
+        "Id": "512450421"
+       },
+       {
+        "Id": "531558656"
+       },
+       {
+        "Id": "596905558"
+       },
+       {
+        "Id": "658855965"
+       },
+       {
+        "Id": "668883685"
+       },
+       {
+        "Id": "743097067"
+       },
+       {
+        "Id": "814470038"
+       },
+       {
+        "Id": "932142228"
+       },
+       {
+        "Id": "951407262"
+       },
+       {
+        "Id": "958448697"
+       },
+       {
+        "Id": "962543201"
+       },
+       {
+        "Id": "1066782567"
+       },
+       {
+        "Id": "1070646873"
+       }
+      ]
+     },
+     {
+      "Id": "3532575223",
+      "Name": "PlaySwordSwoosh",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlaySwordSwoosh",
+      "GUID": "{CB86141B-63DF-4D58-B7E1-8DB041EB2B80}",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "109652261"
+       },
+       {
+        "Id": "288568718"
+       },
+       {
+        "Id": "389683980"
+       },
+       {
+        "Id": "420263720"
+       },
+       {
+        "Id": "425760770"
+       },
+       {
+        "Id": "437445495"
+       },
+       {
+        "Id": "780209697"
+       }
+      ]
+     },
+     {
+      "Id": "4260504407",
+      "Name": "PlayTavernAmbient",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayTavernAmbient",
+      "GUID": "{4086765B-F29B-45B5-9374-1055AD20F3BA}",
+      "DurationType": "OneShot",
+      "DurationMin": "40",
+      "DurationMax": "40",
+      "MediaRefs": [
+       {
+        "Id": "391129792"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{05C8F5AC-9981-D441-99B0-28A46A16C1B5}"
+ }
+}

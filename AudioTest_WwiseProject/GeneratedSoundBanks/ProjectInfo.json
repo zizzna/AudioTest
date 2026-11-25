@@ -1,0 +1,57 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "AudioTest_WwiseProject",
+   "GUID": "{A5448BED-014A-4772-87C2-12734787081E}",
+   "Generator": "2025.1.11.9262"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Android",
+    "GUID": "{09C10CD5-1DA0-47CD-805E-7848145F9CD1}",
+    "BasePlatform": "Android",
+    "BasePlatformGUID": "{A2D401DE-B8B6-4FEB-8142-137C34D507CA}",
+    "Path": "Android"
+   },
+   {
+    "Name": "iOS",
+    "GUID": "{8D942C47-0572-4DD6-8350-18D69500CBA4}",
+    "BasePlatform": "iOS",
+    "BasePlatformGUID": "{ECE03DB4-F948-462D-B2BB-A9173012B1F8}",
+    "Path": "iOS"
+   },
+   {
+    "Name": "Linux",
+    "GUID": "{7F9665A6-39E2-45FE-B454-D5C306E2C44D}",
+    "BasePlatform": "Linux",
+    "BasePlatformGUID": "{BD0BDF13-3125-454F-8BFD-319537169F81}",
+    "Path": "Linux"
+   },
+   {
+    "Name": "Mac",
+    "GUID": "{56C11AE8-7587-43F6-9034-67F2A358BC5B}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{8D4CCBCF-9106-4B24-B74E-ECB0486BD843}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{FD33DECA-C262-47AD-9BF5-DD9ABBF2A5DD}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{3E32439F-8A99-DAAC-B771-765C42CBEB79}"
+ }
+}

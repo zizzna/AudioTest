@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{9E05E2B3-ED1B-4372-972E-8D9EC320C9D2}" SchemaVersion="133">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{9E05E2B3-ED1B-4372-972E-8D9EC320C9D2}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{9E05E2B3-ED1B-4372-972E-8D9EC320C9D2}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{A6FA24A2-5F7B-4240-B169-77DA36B9C030}">
+					<ObjectInclusionList>
+						<ObjectRef Name="PlaySwordImpact" ID="{D96859D9-14A3-446F-A642-5B4F96116D9B}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayOceanWavesAmbient" ID="{F2C818F2-1243-4531-A5A2-3F263A4CBB43}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayTavernAmbient" ID="{4086765B-F29B-45B5-9374-1055AD20F3BA}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBattleShout" ID="{D474AC42-04D7-46E5-9E79-787022770A3F}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBottleBreak" ID="{301E1FEC-A295-4A21-9E74-57EA252BB086}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayCannonWaterImpact" ID="{A3991CF9-2A38-4AE2-970E-E4438D8883D0}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayShipAmbient" ID="{4CB5805F-9731-4D4F-BAD8-CE10098F33A5}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySwordSwoosh" ID="{CB86141B-63DF-4D58-B7E1-8DB041EB2B80}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayMusic1" ID="{6E236949-47A5-4DE0-938D-E7499D1E3E20}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayRudder" ID="{2B59EA33-F9C1-4E31-A89C-E70C9EA21479}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayCannonShipImpact" ID="{D855E6EF-1DA9-4EF1-AAC6-6B79A82063B0}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayMusic2" ID="{BCFCCDEE-D4A7-4FD3-A1C0-167CE15F76A9}" WorkUnitID="{EEB948D9-264D-47F2-B36A-22F4DA5F1689}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>

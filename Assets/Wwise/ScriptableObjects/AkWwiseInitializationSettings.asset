@@ -12,8 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c06b58056c28ff41a66386a4763536d, type: 3}
   m_Name: AkWwiseInitializationSettings
   m_EditorClassIdentifier: AK.Wwise.Unity.API::AkWwiseInitializationSettings
-  PlatformSettingsNameList: []
-  PlatformSettingsList: []
+  PlatformSettingsNameList:
+  - Android
+  - iOS
+  - Linux
+  - Mac
+  - Windows
+  PlatformSettingsList:
+  - {fileID: 11400000, guid: b9aec951479e9b745851ce00805a132d, type: 2}
+  - {fileID: 11400000, guid: 31b97b8365bbd1a4c8335f4c26e01f08, type: 2}
+  - {fileID: 11400000, guid: f676050b900e2d349b3c690d3f4d96fc, type: 2}
+  - {fileID: 11400000, guid: 54f916847c7fb804da5221e05e5e809a, type: 2}
+  - {fileID: 11400000, guid: 8698a894133a7e9419af697cd93cb48b, type: 2}
   InvalidReferencePlatforms: []
   UserSettings:
     m_BasePath: Audio\GeneratedSoundBanks

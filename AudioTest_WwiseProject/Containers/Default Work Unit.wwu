@@ -1,6 +1,2050 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="BottleBreak" ID="{F3D1AFD1-EE00-46AC-9D58-567A9BF6B4DD}" ShortID="755910061">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_bottle_destroy-001" ID="{CD7D920B-FC0D-47A7-B0B5-C1782A3FE77B}" ShortID="595543452">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_bottle_destroy-001" ID="{51A3318D-5DFA-421A-A5F3-75DD79643AF6}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_bottle_destroy-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="415947122"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_bottle_destroy-001" ID="{51A3318D-5DFA-421A-A5F3-75DD79643AF6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_bottle_destroy-002" ID="{A47CF619-8262-4A28-A592-833B7BD9D40D}" ShortID="975486573">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_bottle_destroy-002" ID="{7238BF19-0D76-43E4-90FA-63B221466371}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_bottle_destroy-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="602735421"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_bottle_destroy-002" ID="{7238BF19-0D76-43E4-90FA-63B221466371}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="ShipRudder" ID="{2E399470-A585-4D69-A034-D7C86CB782C8}" ShortID="780306436">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_ship_rudder-001" ID="{95882361-1CDF-4508-8D75-BB6C284DCBE1}" ShortID="358521747">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ship_rudder-001" ID="{08D6CD4C-2E02-4536-84C9-7EAE96DE68BD}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ship_rudder-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="693359385"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ship_rudder-001" ID="{08D6CD4C-2E02-4536-84C9-7EAE96DE68BD}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_ship_rudder-002" ID="{712D062E-EC3D-4318-B106-B2132E4A0A7E}" ShortID="443555877">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ship_rudder-002" ID="{401DF46C-54A9-400D-B2B0-699574B1724A}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ship_rudder-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="490158808"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ship_rudder-002" ID="{401DF46C-54A9-400D-B2B0-699574B1724A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_ship_rudder-003" ID="{288D0DE7-45B8-44F3-AF36-15CCD61DC22D}" ShortID="531486034">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ship_rudder-003" ID="{B915F77F-422C-46B7-9554-55B5201A034E}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ship_rudder-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="98189114"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ship_rudder-003" ID="{B915F77F-422C-46B7-9554-55B5201A034E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_ship_rudder-004" ID="{12DC3FA8-79BC-4A5B-B2C1-4E321F15E329}" ShortID="85157945">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ship_rudder-004" ID="{C6BAE6C2-BB5D-40F4-A7C5-C8F6F9EA752E}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ship_rudder-004.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="532076712"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ship_rudder-004" ID="{C6BAE6C2-BB5D-40F4-A7C5-C8F6F9EA752E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="CannonImpactWater" ID="{8CA757F2-8345-4EBE-B1C7-A1D2EAE5B6CA}" ShortID="388031410">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_cannon_impact_water-001" ID="{0504D778-F5FE-4EA0-B647-6D1D5AE9B881}" ShortID="670370088">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-001" ID="{2269A847-A745-4125-9C38-7FDAFA440F7D}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="355516934"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-001" ID="{2269A847-A745-4125-9C38-7FDAFA440F7D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_water-002" ID="{E7C1C543-4328-4547-9F15-E54E98CE6D71}" ShortID="138122208">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-002" ID="{43E8B91F-9008-4B1E-8506-D9FB21C33D57}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="104476605"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-002" ID="{43E8B91F-9008-4B1E-8506-D9FB21C33D57}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_water-003" ID="{65E938D3-A31A-41E0-A0A3-172EDD1F77DE}" ShortID="722570823">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-003" ID="{4A268AEC-A841-4F7B-AC95-707A1CFE147D}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1037301416"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-003" ID="{4A268AEC-A841-4F7B-AC95-707A1CFE147D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_water-004" ID="{3F0F29B5-A2EA-45C0-9822-F3DB11224177}" ShortID="406665186">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-004" ID="{32C516A2-6B8D-4D71-9197-524A8C494920}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-004.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="477737507"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-004" ID="{32C516A2-6B8D-4D71-9197-524A8C494920}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_water-005" ID="{48BF8EFC-7F25-45D4-B136-F96E1707687C}" ShortID="604821367">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-005" ID="{D4476E5F-7B0A-4E4C-98F0-7E897C96C4DE}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-005.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="749717322"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-005" ID="{D4476E5F-7B0A-4E4C-98F0-7E897C96C4DE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_water-006" ID="{7A315AE4-10B3-4FF3-B22A-D12DB6118B40}" ShortID="638275337">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_water-006" ID="{C06C0545-B074-4BE9-BADD-D582055B2028}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_water-006.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="61330504"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_water-006" ID="{C06C0545-B074-4BE9-BADD-D582055B2028}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="CannonImpactShip" ID="{B1162484-AFAF-4BAC-B44B-0E194A9B4ABD}" ShortID="726194823">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_cannon_impact_ship-001" ID="{FDEE492E-D3C4-47F1-B17B-E0A32A78B31B}" ShortID="611802745">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_ship-001" ID="{374A136F-451A-4090-9353-4DC7F46AEA37}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_ship-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="149427541"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_ship-001" ID="{374A136F-451A-4090-9353-4DC7F46AEA37}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_ship-002" ID="{1608D469-89A5-4013-B987-CD3DDCADB80A}" ShortID="298992365">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_ship-002" ID="{1827AA55-01C6-41CE-B3F2-75AD20172825}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_ship-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="63580696"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_ship-002" ID="{1827AA55-01C6-41CE-B3F2-75AD20172825}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_cannon_impact_ship-003" ID="{604C5F08-7F90-4BF2-B9AC-3CB5C0BFE28E}" ShortID="112009933">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_cannon_impact_ship-003" ID="{56BF7E99-88DA-4727-BFF7-BAEFB87BEDD2}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_cannon_impact_ship-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="904969000"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_cannon_impact_ship-003" ID="{56BF7E99-88DA-4727-BFF7-BAEFB87BEDD2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="SwordSwoosh" ID="{E02863A3-8992-41C0-A54A-F3CE20A13A9E}" ShortID="677158554">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_sword_swoosh-001" ID="{50DEB757-D735-4E19-A4A3-F40EA29E918D}" ShortID="200082126">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-001" ID="{4B92293C-CB26-4247-A37F-7CC755C4EEB9}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="437445495"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-001" ID="{4B92293C-CB26-4247-A37F-7CC755C4EEB9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-002" ID="{D92D7B7F-B2CA-4A0E-889E-E2333681462D}" ShortID="133645148">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-002" ID="{0E8039C5-5BEA-445B-9E49-D09B520229D3}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="288568718"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-002" ID="{0E8039C5-5BEA-445B-9E49-D09B520229D3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-003" ID="{68A0779F-F964-4936-8E1D-417CA1F7C303}" ShortID="501207873">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-003" ID="{C83AE9B1-12C6-41E0-B0C1-9494FB0966B8}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="425760770"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-003" ID="{C83AE9B1-12C6-41E0-B0C1-9494FB0966B8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-004" ID="{3AC11762-2E96-4F7D-89C5-CB0F9230C6DC}" ShortID="761426398">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-004" ID="{7BF3C389-40FE-4B80-8D29-F95023671462}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-004.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="780209697"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-004" ID="{7BF3C389-40FE-4B80-8D29-F95023671462}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-005" ID="{5B213AC5-D6E2-48B1-8F24-9626AE583494}" ShortID="645975990">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-005" ID="{22CD53E9-B54B-4291-B8AC-4093F3C9C79C}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-005.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="420263720"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-005" ID="{22CD53E9-B54B-4291-B8AC-4093F3C9C79C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-006" ID="{C904C6BC-8FEF-423E-BFED-B81DFD6D1AF1}" ShortID="838260815">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-006" ID="{56E9A93A-FB0E-4F25-B534-280A53310DFD}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-006.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="389683980"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-006" ID="{56E9A93A-FB0E-4F25-B534-280A53310DFD}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_swoosh-007" ID="{020E324A-B830-4AEA-8E51-84438D908AFF}" ShortID="812332793">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_swoosh-007" ID="{6F9BDE90-98B8-4DEC-A12B-0361E45328DB}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_swoosh-007.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="109652261"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_swoosh-007" ID="{6F9BDE90-98B8-4DEC-A12B-0361E45328DB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="BattleShout" ID="{817B87FD-94C3-4976-AE48-77F889581DD6}" ShortID="1029627950">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_battle_shout-001" ID="{078BE7C4-BA78-4C90-91F6-6FC88F247E1F}" ShortID="372720620">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-001" ID="{40AD96E6-194E-4D20-B5E7-D134BD700A84}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="480789866"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-001" ID="{40AD96E6-194E-4D20-B5E7-D134BD700A84}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-002" ID="{52DAF011-15FD-4470-9D3F-9D711AE01211}" ShortID="39230962">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-002" ID="{AFF884ED-A19D-462E-B466-38BB73D239A9}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="869866462"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-002" ID="{AFF884ED-A19D-462E-B466-38BB73D239A9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-003" ID="{4FF52D95-8EF8-4FD9-8634-8085BB57CE46}" ShortID="13690439">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-003" ID="{7F1BA86D-A1A1-448B-A7E9-27383F16BF62}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="661502711"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-003" ID="{7F1BA86D-A1A1-448B-A7E9-27383F16BF62}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-004" ID="{6BF52872-8D0C-4678-918C-491F0D2CA097}" ShortID="52635193">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-004" ID="{0226F534-8710-4793-A180-E8E5A0286ED1}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-004.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="470779885"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-004" ID="{0226F534-8710-4793-A180-E8E5A0286ED1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-005" ID="{29951D9A-74BC-4290-9FF4-E7CCE80ED683}" ShortID="657280222">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-005" ID="{29BD4EAB-3362-4D79-A9EF-F388C6B113F6}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-005.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="347097187"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-005" ID="{29BD4EAB-3362-4D79-A9EF-F388C6B113F6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-006" ID="{3AAE9899-81AA-4AAF-B2F7-EFF2E5D4AD21}" ShortID="419269215">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-006" ID="{16FF980E-A21C-40F9-A5B9-7AC29D4AF147}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-006.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="184459339"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-006" ID="{16FF980E-A21C-40F9-A5B9-7AC29D4AF147}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-007" ID="{36A515C7-B11E-4203-B615-CF807795475C}" ShortID="575627866">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-007" ID="{AD5E6391-683B-4E9A-A039-349A35010170}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-007.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="98273087"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-007" ID="{AD5E6391-683B-4E9A-A039-349A35010170}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-008" ID="{D5F1DA2D-B110-4582-81A5-F12F5A4F7947}" ShortID="119424908">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-008" ID="{ED736CB1-2F90-4609-A469-C9D500A310FC}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-008.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="497961258"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-008" ID="{ED736CB1-2F90-4609-A469-C9D500A310FC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-009" ID="{C4266969-0658-4D67-AEF2-FC33D12903EC}" ShortID="462674072">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-009" ID="{398F9EF8-A839-482F-9E1C-83DC07389115}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-009.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="706684736"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-009" ID="{398F9EF8-A839-482F-9E1C-83DC07389115}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-010" ID="{B2F9C35B-9AC9-48E0-93FF-7FCEEA2077CE}" ShortID="950587223">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-010" ID="{AB64CFAB-4237-40E3-B715-0E9A7B0F86FC}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-010.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="433899388"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-010" ID="{AB64CFAB-4237-40E3-B715-0E9A7B0F86FC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_battle_shout-011" ID="{B4B22E81-A7CD-4194-8A62-52E8C8322513}" ShortID="905686482">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_battle_shout-011" ID="{491740EF-B63A-4123-9E8E-B21718A76C49}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_battle_shout-011.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="45821000"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_battle_shout-011" ID="{491740EF-B63A-4123-9E8E-B21718A76C49}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="SwordImpact" ID="{9F4040A8-D0D6-4E6A-9748-ACE3DADFE5E3}" ShortID="634272221">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_sword_impact-001" ID="{70617BBA-05DF-4DED-862A-E9FA91F1DE1C}" ShortID="303523014">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-001" ID="{F14B4932-FE3C-49BA-BF98-36354B4DBE96}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="159203326"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-001" ID="{F14B4932-FE3C-49BA-BF98-36354B4DBE96}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-002" ID="{4875C2F1-E319-4B6E-82DE-C19BB644AD21}" ShortID="948173365">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-002" ID="{6BD6CD05-3AF6-4763-A735-51C7AF0C3D67}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="658855965"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-002" ID="{6BD6CD05-3AF6-4763-A735-51C7AF0C3D67}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-003" ID="{F395D47D-5DD4-47C0-A2E7-CFDA1B378F90}" ShortID="1034542660">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-003" ID="{E7222B68-45BE-4684-BF5D-986D0746C277}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1070646873"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-003" ID="{E7222B68-45BE-4684-BF5D-986D0746C277}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-004" ID="{B12AC180-EBF4-47A0-AA4E-2817BFCD3BA4}" ShortID="1064746085">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-004" ID="{D61080C8-DF5E-4BAE-8F4E-833DD2843D5E}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-004.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="496035396"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-004" ID="{D61080C8-DF5E-4BAE-8F4E-833DD2843D5E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-005" ID="{300D68CA-E41B-49EF-908D-CA0F83E48C44}" ShortID="201185081">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-005" ID="{03A8E954-F844-41AC-8DF7-03ED76A9CDCC}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-005.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="962543201"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-005" ID="{03A8E954-F844-41AC-8DF7-03ED76A9CDCC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-006" ID="{86D243FC-4489-4824-BE24-1CEAFF5CE5D7}" ShortID="256316272">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-006" ID="{BBB85A9B-26FD-41DB-9429-2BDC225DA9AA}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-006.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="151790256"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-006" ID="{BBB85A9B-26FD-41DB-9429-2BDC225DA9AA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-007" ID="{42E09EF1-4D9C-4E3A-B41A-6B0988B9F497}" ShortID="164593134">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-007" ID="{FAC1A0CD-41DC-471C-873E-30EDE4B0043C}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-007.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="272737174"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-007" ID="{FAC1A0CD-41DC-471C-873E-30EDE4B0043C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-008" ID="{C916ACE6-8261-440F-9811-8F05988C773F}" ShortID="729371972">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-008" ID="{D465C9D9-D7C3-4787-9F32-F754CC7F8F06}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-008.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="531558656"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-008" ID="{D465C9D9-D7C3-4787-9F32-F754CC7F8F06}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-009" ID="{B782395C-86C8-4219-8CED-90AF2D9D0FA2}" ShortID="468322640">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-009" ID="{71024390-B7A6-4436-BBD8-C191D3B3A63F}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-009.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="743097067"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-009" ID="{71024390-B7A6-4436-BBD8-C191D3B3A63F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-010" ID="{BE051348-1D23-40EF-99B1-3F3789F43D52}" ShortID="238451260">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-010" ID="{CA503FD1-0A57-4F97-9545-02EF49DF79C2}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-010.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="596905558"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-010" ID="{CA503FD1-0A57-4F97-9545-02EF49DF79C2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-011" ID="{F34E2C7C-DA21-4180-8651-F432EE9DF458}" ShortID="718060003">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-011" ID="{C5EA7BC8-F0AD-4A84-82CE-C939878A79EC}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-011.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="958448697"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-011" ID="{C5EA7BC8-F0AD-4A84-82CE-C939878A79EC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-012" ID="{6B4B2F57-2717-4237-93E2-AB56B11703D7}" ShortID="1039908753">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-012" ID="{CF1CA2AD-91CF-4133-838C-DD5B42776553}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-012.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="932142228"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-012" ID="{CF1CA2AD-91CF-4133-838C-DD5B42776553}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-013" ID="{1869C0C2-DD7C-4C95-841E-D75787AEE6DA}" ShortID="351158193">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-013" ID="{EC35464F-5F97-488C-933A-E74C654F5B29}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-013.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="668883685"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-013" ID="{EC35464F-5F97-488C-933A-E74C654F5B29}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-014" ID="{079DF193-45C3-44F3-BA71-03CDA922996E}" ShortID="346555678">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-014" ID="{41E087D0-7BA6-4CE3-91A9-BBD962175075}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-014.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="512450421"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-014" ID="{41E087D0-7BA6-4CE3-91A9-BBD962175075}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-015" ID="{9A2F5B45-8C1C-4992-BDBD-174FE69AB509}" ShortID="667750795">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-015" ID="{613227D3-FC6A-4460-9210-2B6E715EB780}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-015.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="66929976"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-015" ID="{613227D3-FC6A-4460-9210-2B6E715EB780}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-016" ID="{5E102C5C-C647-4943-BE90-53FB2D91B439}" ShortID="226538168">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-016" ID="{58669818-8F40-459B-BD9F-31D78C88C676}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-016.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="49769628"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-016" ID="{58669818-8F40-459B-BD9F-31D78C88C676}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-017" ID="{669E3B4B-EEF4-4A52-B99D-B8661D787AD7}" ShortID="743242186">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-017" ID="{37833059-9DAC-488F-9A64-FC280CBD6FC4}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-017.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="951407262"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-017" ID="{37833059-9DAC-488F-9A64-FC280CBD6FC4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-018" ID="{AE224DBB-5E01-4FC3-B571-E223268F4DBC}" ShortID="164381932">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-018" ID="{D3015DD5-3E79-4282-9B1E-5711412806EB}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-018.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="353069419"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-018" ID="{D3015DD5-3E79-4282-9B1E-5711412806EB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-019" ID="{06090CF0-CD01-4AC1-BE62-C4AAF44F7031}" ShortID="849687075">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-019" ID="{108C831D-DD36-41DA-ADA5-06A87A5AFBF7}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-019.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="115882401"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-019" ID="{108C831D-DD36-41DA-ADA5-06A87A5AFBF7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-020" ID="{2D027EA9-DA29-4211-9E87-02E2134F5EF1}" ShortID="1060972796">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-020" ID="{73215894-CF53-4072-9E59-1E56D80D7A91}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-020.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="814470038"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-020" ID="{73215894-CF53-4072-9E59-1E56D80D7A91}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-021" ID="{D9B95423-2A3F-44AE-92CD-AC75575A9C68}" ShortID="829904734">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-021" ID="{D11F588B-BA23-43BF-AB4E-DBF9CAFF2500}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-021.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="142962596"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-021" ID="{D11F588B-BA23-43BF-AB4E-DBF9CAFF2500}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-022" ID="{C36AE38A-1BE5-419E-858B-EB6F9788C00B}" ShortID="418452672">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-022" ID="{9DF6C254-9EC4-42D7-A2A7-9B5E9BAF555D}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-022.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="275944573"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-022" ID="{9DF6C254-9EC4-42D7-A2A7-9B5E9BAF555D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-023" ID="{2377427C-39EA-43F6-B64C-AE7E53DEA299}" ShortID="605638536">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-023" ID="{7A158D8D-90DB-4B52-AF9C-C17E0553C6F9}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-023.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="136300913"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-023" ID="{7A158D8D-90DB-4B52-AF9C-C17E0553C6F9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-024" ID="{396282F6-2D08-4C4B-9977-28EDEBB4F153}" ShortID="607810997">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-024" ID="{90793F28-06DA-4546-88BE-91D032A7FA12}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-024.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1066782567"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-024" ID="{90793F28-06DA-4546-88BE-91D032A7FA12}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="16bit_sword_impact-025" ID="{2AA7FEE1-9ACE-4F87-B610-9137CE707B61}" ShortID="151729862">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_sword_impact-025" ID="{DC2CE1A2-7BEC-45C2-B186-248B8D99F5CB}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_sword_impact-025.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="492513060"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_sword_impact-025" ID="{DC2CE1A2-7BEC-45C2-B186-248B8D99F5CB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<PropertyContainer Name="AmbientTavern" ID="{4B40528C-FD3C-44BB-809C-FEAE6EA205DD}" ShortID="733079525">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_ambient_tavern" ID="{DF8A0089-BE2B-4112-9B1E-8025F1DDBD7A}" ShortID="44188030">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ambient_tavern" ID="{BE4992C9-69E2-4B78-A9B1-986C17C564C7}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ambient_tavern.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="391129792"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ambient_tavern" ID="{BE4992C9-69E2-4B78-A9B1-986C17C564C7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</PropertyContainer>
+				<PropertyContainer Name="AmbientOceanWaves" ID="{84270763-97F8-4138-B11C-9A464983A693}" ShortID="317346796">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_ambient_oceanwaves" ID="{490AAA3D-F580-4D58-99CC-07093688E945}" ShortID="783300395">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ambient_oceanwaves" ID="{0C11DE76-9E0F-4467-848B-1FD63ECDC03C}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ambient_oceanwaves.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="492229563"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ambient_oceanwaves" ID="{0C11DE76-9E0F-4467-848B-1FD63ECDC03C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</PropertyContainer>
+				<PropertyContainer Name="AmbientShip" ID="{4ACA8177-88CC-4AFB-910C-AB08BBAABC6A}" ShortID="982068194">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="16bit_ambient_ship" ID="{E00CDCC3-3268-4909-9C97-344180C42FE8}" ShortID="720344474">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="16bit_ambient_ship" ID="{A0B81619-047A-49D8-92F2-BF24BE17BD57}">
+									<Language>SFX</Language>
+									<AudioFile>16bit_ambient_ship.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="517581143"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="16bit_ambient_ship" ID="{A0B81619-047A-49D8-92F2-BF24BE17BD57}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</PropertyContainer>
+				<MusicPlaylistContainer Name="Music1" ID="{127C011E-716C-449F-B283-DFA46211C116}" ShortID="622582414">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{37434ED7-6CCA-4088-B73E-41EF31A322A4}" ShortID="621404392"/>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{A2091B3F-4EC4-4AE9-9DEC-6B68FC0C3DF0}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{1C2EC886-67DB-45C0-B9D6-51D668750F3E}">
+											<TransitionInfo/>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicSegment Name="Music1" ID="{F894C060-36A2-42F2-8F3B-F7785B9D24E0}" ShortID="473871622">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="16562.4960501363"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="16bit_music1_drums" ID="{8A33D106-6DF4-4360-9593-39D915474D8A}" ShortID="464149382">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{276DC8CF-36C5-4E8A-8509-19F089F23973}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music1_drums" ID="{DD7A059F-0F54-4663-B1F9-526F1B9654B6}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music1_drums.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="575363412"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{C0002E1B-89B3-4759-9DB9-FD007A483ECA}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music1_drums" ID="{1CD7BF1F-B31F-4972-A6F4-CFD3D73BC67D}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="15380.8333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music1_drums" ID="{DD7A059F-0F54-4663-B1F9-526F1B9654B6}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music1_guitar" ID="{0B1E8F13-F8BE-4483-A8ED-A1EFEF4C3FB4}" ShortID="214950770">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{3D3112BD-92DC-4B4E-806A-60B61DAAB219}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music1_guitar" ID="{FA78A8E3-3AEF-49DD-9E7B-865785160535}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music1_guitar.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="11779203"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{0E1276F7-3986-4F46-A6D2-21E9E802F619}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music1_guitar" ID="{5F9B80AB-6E5E-4A31-9422-C0447F7B2546}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="15380.8333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music1_guitar" ID="{FA78A8E3-3AEF-49DD-9E7B-865785160535}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music1_strings" ID="{67821CCF-73B4-44F8-822A-E62C8DE374E0}" ShortID="595739670">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{5B0BE6DE-9B12-4C94-BBA1-B6083F7A9A97}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music1_strings" ID="{AC144D28-253D-42F7-B6E1-84151BAB71FE}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music1_strings.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="140468269"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{7DABC465-0DB5-4100-AF09-7C3BD08247B2}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music1_strings" ID="{6D02DA2F-5B8B-42E3-A7FB-3181DCD2209C}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="15380.8333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music1_strings" ID="{AC144D28-253D-42F7-B6E1-84151BAB71FE}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music1_woodwinds" ID="{9786379D-97AD-4044-B74F-1B448F6D0A14}" ShortID="49615279">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{A90B97E9-CA2A-4CE5-84BF-0CD2C39BF944}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music1_woodwinds" ID="{E6C63940-1F09-4513-867A-6A7071216958}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music1_woodwinds.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="494890752"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{AC2E2FE3-85D8-423B-9244-3E622287008F}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music1_woodwinds" ID="{A8B3A27D-45CC-4FAE-85B6-91562C907937}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="15380.8333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music1_woodwinds" ID="{E6C63940-1F09-4513-867A-6A7071216958}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music_brass" ID="{0B90B561-F73E-42C7-B74C-588B39DBF090}" ShortID="689318794">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{DEBF8E20-4D21-4A5E-9471-95D541962821}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music_brass" ID="{1AE747DD-CE91-486A-B7DD-BFB339A19554}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music_brass.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="459099949"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{9D27A0D1-E943-47C0-965C-8141A3C11CC7}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music_brass" ID="{80E82720-64D3-4054-A35D-F85E2CEF01EE}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="15380.8333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music_brass" ID="{1AE747DD-CE91-486A-B7DD-BFB339A19554}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<MusicCue Name="Entry Cue" ID="{2765CAC5-8650-452C-941B-811C133789FA}"/>
+									<MusicCue Name="Exit Cue" ID="{3D8F986E-1388-464D-95E4-DBFA99DD704C}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="15381.6840930248"/>
+										</PropertyList>
+									</MusicCue>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+				<MusicPlaylistContainer Name="Music2" ID="{61CF7466-DA1B-4E3B-AB61-962BB0D558AA}" ShortID="506619465">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{01A0464E-0368-4FA8-B4CD-5EF88284855F}" ShortID="854462974"/>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{32DEBCC5-FA04-42C7-B3B4-AB30DC6DF74A}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{B4482331-D126-4149-BB3B-6536DCBED3C8}">
+											<TransitionInfo/>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicSegment Name="Music2" ID="{085237AA-2D88-4E99-9668-EC35BB71DFE3}" ShortID="567244801">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="57165.3543307087"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="16bit_music2_brass" ID="{3679C7D5-5CBF-4EA9-BC41-8CF204D82B44}" ShortID="568086876">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{EAB016D6-881D-4270-BA24-E4A34F1CBD2F}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music2_brass" ID="{9E05DFF7-4027-4935-BE35-E8F3A5D56102}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music2_brass.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="211500589"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{9E92316A-2CEF-4C0C-B98A-E57067DEAD65}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music2_brass" ID="{A60619C7-7BCA-4EEA-ACF8-9D2CCA6FE84D}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="56000"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music2_brass" ID="{9E05DFF7-4027-4935-BE35-E8F3A5D56102}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music2_choir" ID="{5251A75A-8DD9-4730-A27C-7EE8FE12CF05}" ShortID="73685559">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{A96B92F7-0C65-49EE-8AED-195863D2B88C}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music2_choir" ID="{2AC0CD22-952B-4F8F-9B08-A80A26653D43}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music2_choir.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="745055315"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{29AE359A-5B06-47A0-866F-AA49037A5960}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music2_choir" ID="{009D6CB9-366E-4773-8975-6F4D2367AFF7}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="56000"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music2_choir" ID="{2AC0CD22-952B-4F8F-9B08-A80A26653D43}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music2_drums" ID="{D7EF741F-589F-47D9-8E6C-30BA89A9902D}" ShortID="362645031">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{63B80E4B-6E7C-45AC-B3AA-8E35919D3B5D}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music2_drums" ID="{CD19EE65-856B-451C-97CB-4B580E15CB1D}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music2_drums.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="321663584"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{AFC589F2-487E-43E5-830A-C05AFBC143F5}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music2_drums" ID="{A6F1CE6E-EC8F-4B87-8F13-3BDD426A809A}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="56000"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music2_drums" ID="{CD19EE65-856B-451C-97CB-4B580E15CB1D}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music2_strings" ID="{27494E80-F5C6-4350-BE8B-76E09CB4F88D}" ShortID="530604677">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{6CD69FC6-07E4-404C-BE4A-AB6A7EA041BE}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music2_strings" ID="{E2480025-825E-4AB7-A1A6-896DF43EA2F7}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music2_strings.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="514974415"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{B2D551B8-95DF-4534-83A7-4EC7C52E8852}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music2_strings" ID="{E031748A-7313-4ED0-9242-E7BB8E504280}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="56000"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music2_strings" ID="{E2480025-825E-4AB7-A1A6-896DF43EA2F7}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="16bit_music2_woodwinds" ID="{4873065B-9972-4C99-8EC6-F6B39012335E}" ShortID="415122360">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{06B2FA4A-A7FA-4162-8811-3A683D9A92B1}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="16bit_music2_woodwinds" ID="{F8007F43-05F9-4461-81C3-0A8DF3151944}">
+											<Language>SFX</Language>
+											<AudioFile>16bit_music2_woodwinds.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="594769846"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{64B2CCF8-A0EF-43C6-A22A-60A52A35E029}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="16bit_music2_woodwinds" ID="{3C5773DC-CDEE-4D81-B9E4-85619E5AE0F0}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="56000"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="16bit_music2_woodwinds" ID="{F8007F43-05F9-4461-81C3-0A8DF3151944}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<MusicCue Name="Entry Cue" ID="{6CE4CAA2-6FF5-4181-95E3-2CBADCA1E493}"/>
+									<MusicCue Name="Exit Cue" ID="{67394C35-150D-4476-B17C-15CF0B61144C}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="56007.874015748"/>
+										</PropertyList>
+									</MusicCue>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>
