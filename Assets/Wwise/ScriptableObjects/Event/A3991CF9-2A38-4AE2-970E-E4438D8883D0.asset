@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0cedf84f440ba744bae0ee87ab6c65b, type: 3}
+  m_Name: A3991CF9-2A38-4AE2-970E-E4438D8883D0
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: PlayCannonWaterImpact
+  id: 1029812115
+  guid: A3991CF9-2A38-4AE2-970E-E4438D8883D0
+  IsInUserDefinedSoundBank: 1
