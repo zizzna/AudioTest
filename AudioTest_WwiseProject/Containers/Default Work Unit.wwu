@@ -9,7 +9,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -68,7 +68,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -171,7 +171,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -318,7 +318,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -399,7 +399,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -568,7 +568,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -825,7 +825,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Conversion" ID="{C5D8CE02-E393-45B5-8BB9-E8294042753F}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1562,6 +1562,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<MusicTrack Name="16bit_music1_drums" ID="{8A33D106-6DF4-4360-9593-39D915474D8A}" ShortID="464149382">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1606,6 +1613,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music1_guitar" ID="{0B1E8F13-F8BE-4483-A8ED-A1EFEF4C3FB4}" ShortID="214950770">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1650,6 +1664,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music1_strings" ID="{67821CCF-73B4-44F8-822A-E62C8DE374E0}" ShortID="595739670">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1694,6 +1715,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music1_woodwinds" ID="{9786379D-97AD-4044-B74F-1B448F6D0A14}" ShortID="49615279">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1738,6 +1766,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music_brass" ID="{0B90B561-F73E-42C7-B74C-588B39DBF090}" ShortID="689318794">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1848,6 +1883,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<MusicTrack Name="16bit_music2_brass" ID="{3679C7D5-5CBF-4EA9-BC41-8CF204D82B44}" ShortID="568086876">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1892,6 +1934,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music2_choir" ID="{5251A75A-8DD9-4730-A27C-7EE8FE12CF05}" ShortID="73685559">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1936,6 +1985,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music2_drums" ID="{D7EF741F-589F-47D9-8E6C-30BA89A9902D}" ShortID="362645031">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -1980,6 +2036,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music2_strings" ID="{27494E80-F5C6-4350-BE8B-76E09CB4F88D}" ShortID="530604677">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>
@@ -2024,6 +2087,13 @@
 									</ObjectLists>
 								</MusicTrack>
 								<MusicTrack Name="16bit_music2_woodwinds" ID="{4873065B-9972-4C99-8EC6-F6B39012335E}" ShortID="415122360">
+									<PropertyList>
+										<Property Name="IsStreamingEnabled" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{CDB79074-7E9E-459C-901C-CC62D66CDD1F}"/>

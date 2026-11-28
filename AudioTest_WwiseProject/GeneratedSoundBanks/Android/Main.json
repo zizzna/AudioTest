@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{A6FA24A2-5F7B-4240-B169-77DA36B9C030}",
     "Language": "SFX",
-    "Hash": "{7459D11F-ADF7-4265-B3E7-69DEB6E18998}",
+    "Hash": "{8F8A00F8-5F3B-A6FE-B091-A19A0EDCCCF9}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -18,9 +18,10 @@
      {
       "Id": "11779203",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music1_guitar.wav",
+      "Path": "Media/11779203.wem",
       "CachePath": "E4/{E4B0D8D2-08D5-C964-E0AE-E8705EC7EB49}.wem"
      },
      {
@@ -29,7 +30,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-011.wav",
-      "CachePath": "C6/{C68DC09D-2996-F069-107C-2AF2DC9CFC87}.wem"
+      "CachePath": "F9/{F98FD440-668D-1FC0-467B-FAEE376E064E}.wem"
      },
      {
       "Id": "49769628",
@@ -37,7 +38,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-016.wav",
-      "CachePath": "C7/{C7DD2480-095B-9BED-3F1C-A401DD57E713}.wem"
+      "CachePath": "46/{46C855D7-3878-3022-A9A2-1339FEDE530E}.wem"
      },
      {
       "Id": "61330504",
@@ -45,7 +46,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-006.wav",
-      "CachePath": "F7/{F77C285B-940B-9F83-AC25-000EB4E7B89B}.wem"
+      "CachePath": "C7/{C755B964-8688-326B-6E3F-B933FE0CF0AA}.wem"
      },
      {
       "Id": "63580696",
@@ -53,7 +54,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_ship-002.wav",
-      "CachePath": "F7/{F7C2DD76-22E5-CD2C-8E01-133FCC5D050E}.wem"
+      "CachePath": "B4/{B477F302-3E4B-726C-BA7A-2A9F7D262F3F}.wem"
      },
      {
       "Id": "66929976",
@@ -61,7 +62,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-015.wav",
-      "CachePath": "CD/{CD4EC98B-0080-EEFE-CD31-DEF26F150D69}.wem"
+      "CachePath": "B7/{B731E7F8-DF40-F5BA-1456-98121FD91DC3}.wem"
      },
      {
       "Id": "98189114",
@@ -69,7 +70,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_ship_rudder-003.wav",
-      "CachePath": "ED/{ED1992AF-2FAC-7345-E5BD-C3F057D989E0}.wem"
+      "CachePath": "71/{71CA5B7B-44BC-4F08-3718-F8F6DA813D94}.wem"
      },
      {
       "Id": "98273087",
@@ -77,7 +78,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-007.wav",
-      "CachePath": "76/{76FCC68D-01F7-F19F-0D4E-7257F9AB88E1}.wem"
+      "CachePath": "4F/{4F9D1403-A0AE-E0BA-8D6C-72263ADBF2F6}.wem"
      },
      {
       "Id": "104476605",
@@ -85,7 +86,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-002.wav",
-      "CachePath": "8A/{8A22CFD2-B3F6-CED0-C6F8-CE4D78651AA4}.wem"
+      "CachePath": "21/{21545CAE-6B4A-4A60-B4A0-5F6E40E791F9}.wem"
      },
      {
       "Id": "109652261",
@@ -93,7 +94,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-007.wav",
-      "CachePath": "0B/{0BA9974A-F408-6178-D57C-15CB47209F9C}.wem"
+      "CachePath": "BA/{BA03C1CA-F3B8-83AE-27DA-C9DD2D153A50}.wem"
      },
      {
       "Id": "115882401",
@@ -101,7 +102,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-019.wav",
-      "CachePath": "1C/{1CC78900-8C36-351A-8923-6FCF81CB1719}.wem"
+      "CachePath": "B9/{B9AB5E8E-25A3-C4C1-3184-219C49A95D6D}.wem"
      },
      {
       "Id": "136300913",
@@ -109,14 +110,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-023.wav",
-      "CachePath": "5B/{5B9E08BC-2E8E-A467-E7DF-DFD064F8B71E}.wem"
+      "CachePath": "AE/{AE832168-9F42-D522-D321-2B07F13516A0}.wem"
      },
      {
       "Id": "140468269",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music1_strings.wav",
+      "Path": "Media/140468269.wem",
       "CachePath": "39/{393A7645-1CD2-7C04-0389-56F911D85B20}.wem"
      },
      {
@@ -125,7 +127,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-021.wav",
-      "CachePath": "A8/{A86DE3F0-54AD-CA73-6F6C-AF2B4A54211D}.wem"
+      "CachePath": "97/{972443E7-BADF-0361-7A2D-57F480845F62}.wem"
      },
      {
       "Id": "149427541",
@@ -133,7 +135,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_ship-001.wav",
-      "CachePath": "45/{456F9857-A423-1688-0A43-E2E975799D58}.wem"
+      "CachePath": "3F/{3F9CCB4C-2B72-60AA-02D7-9BCD9D9A672A}.wem"
      },
      {
       "Id": "151790256",
@@ -141,7 +143,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-006.wav",
-      "CachePath": "5F/{5F668C94-9A8B-BC32-2E1E-A06117D5CF21}.wem"
+      "CachePath": "57/{5790D719-9A80-1B8B-75C4-561807AFE778}.wem"
      },
      {
       "Id": "159203326",
@@ -149,7 +151,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-001.wav",
-      "CachePath": "AA/{AA1093EE-5B36-6A92-99CE-CB9ED59D909A}.wem"
+      "CachePath": "73/{7354B401-BC4D-F38E-DA83-7A6553B78669}.wem"
      },
      {
       "Id": "184459339",
@@ -157,14 +159,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-006.wav",
-      "CachePath": "66/{66041415-B5F9-879E-8991-D59015987384}.wem"
+      "CachePath": "2E/{2E74237D-794E-026B-D4E7-7B00549257FC}.wem"
      },
      {
       "Id": "211500589",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music2_brass.wav",
+      "Path": "Media/211500589.wem",
       "CachePath": "46/{46E5289C-2337-3534-A8ED-D8CAED875911}.wem"
      },
      {
@@ -173,7 +176,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-007.wav",
-      "CachePath": "D1/{D1ED7791-7738-BAF4-4109-19412ED2BB57}.wem"
+      "CachePath": "AE/{AE9D84C7-38E7-870D-1B0D-EA9919F51539}.wem"
      },
      {
       "Id": "275944573",
@@ -181,7 +184,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-022.wav",
-      "CachePath": "C1/{C14708F8-9111-AE1B-2783-910B5D69EBB5}.wem"
+      "CachePath": "79/{79E56364-B676-FD9F-8EBC-B8EB5FA2E78B}.wem"
      },
      {
       "Id": "288568718",
@@ -189,14 +192,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-002.wav",
-      "CachePath": "01/{01FA0565-9FB6-945E-9A0D-896CA88049F5}.wem"
+      "CachePath": "82/{820FA6D4-149D-B5F2-50C1-BC34EFD212F0}.wem"
      },
      {
       "Id": "321663584",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music2_drums.wav",
+      "Path": "Media/321663584.wem",
       "CachePath": "D3/{D37315BC-B7DE-1CD4-F3EA-301AD96B7D82}.wem"
      },
      {
@@ -205,7 +209,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-005.wav",
-      "CachePath": "39/{39CBD94D-455E-541B-1F99-7DD20ADC4028}.wem"
+      "CachePath": "32/{32965AF6-AB9E-1E61-F330-B0347FA04DCD}.wem"
      },
      {
       "Id": "353069419",
@@ -213,7 +217,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-018.wav",
-      "CachePath": "A7/{A74C39E8-BF0F-7E15-8070-FFBEE9D91AB9}.wem"
+      "CachePath": "F1/{F1F6236B-8C56-39FF-4483-A823FFE7A2C8}.wem"
      },
      {
       "Id": "355516934",
@@ -221,7 +225,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-001.wav",
-      "CachePath": "17/{17C3DC5C-AE8F-96FB-9E41-4AFAC4D87880}.wem"
+      "CachePath": "CC/{CC15129F-DCD1-E951-CA12-B63896B84893}.wem"
      },
      {
       "Id": "389683980",
@@ -229,7 +233,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-006.wav",
-      "CachePath": "B4/{B4A262D9-ED4F-0C9E-0E29-325DA43E994D}.wem"
+      "CachePath": "2E/{2E7DD87A-D32A-0924-D38F-76FFCBF97354}.wem"
      },
      {
       "Id": "391129792",
@@ -245,7 +249,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_bottle_destroy-001.wav",
-      "CachePath": "D2/{D2A36831-1245-44DA-A272-C8F5CF5C5796}.wem"
+      "CachePath": "90/{905C2C17-61D2-B566-4740-A2C174AFFBA8}.wem"
      },
      {
       "Id": "420263720",
@@ -253,7 +257,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-005.wav",
-      "CachePath": "17/{17EA8BFA-F81A-C983-7DA1-C4D1BD6E459B}.wem"
+      "CachePath": "64/{64A353B1-57BE-1836-D243-672C15200B14}.wem"
      },
      {
       "Id": "425760770",
@@ -261,7 +265,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-003.wav",
-      "CachePath": "21/{21AB556C-7C7B-AF6C-0F2F-71C366493CA7}.wem"
+      "CachePath": "FB/{FB690BB8-171B-053F-7D83-6A20BE43793C}.wem"
      },
      {
       "Id": "433899388",
@@ -269,7 +273,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-010.wav",
-      "CachePath": "20/{2038E469-3DE1-9F2F-10FC-B94367033EBF}.wem"
+      "CachePath": "24/{249BD6F7-9500-137D-24C1-CB85241F5DBD}.wem"
      },
      {
       "Id": "437445495",
@@ -277,14 +281,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-001.wav",
-      "CachePath": "30/{3072669F-593B-598D-A972-AF150289848C}.wem"
+      "CachePath": "93/{938ADF8C-025A-4B93-0E9A-7A453A261B48}.wem"
      },
      {
       "Id": "459099949",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music_brass.wav",
+      "Path": "Media/459099949.wem",
       "CachePath": "BB/{BB142C3C-68D7-E16B-6E33-4FE27EED9C62}.wem"
      },
      {
@@ -293,7 +298,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-004.wav",
-      "CachePath": "33/{335A752F-E4FD-7EE7-B6D2-67167E2CE80D}.wem"
+      "CachePath": "FF/{FFF0940B-71E0-2443-53CE-98143DE38223}.wem"
      },
      {
       "Id": "477737507",
@@ -301,7 +306,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-004.wav",
-      "CachePath": "0A/{0A3CB7AA-6EDE-A071-DD8D-E2B1BDFD5D25}.wem"
+      "CachePath": "FF/{FF32D4BF-0B0B-335A-B055-802C3F64DEF0}.wem"
      },
      {
       "Id": "480789866",
@@ -309,7 +314,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-001.wav",
-      "CachePath": "A5/{A57B5BB8-72E8-00F3-2372-53BD1C22D911}.wem"
+      "CachePath": "A1/{A1DB29AC-3CED-EEC9-E69D-FB1F2BDFD1D3}.wem"
      },
      {
       "Id": "490158808",
@@ -317,7 +322,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_ship_rudder-002.wav",
-      "CachePath": "72/{7275810B-DDD9-2194-77A4-92304B08EE24}.wem"
+      "CachePath": "A8/{A89C693F-B72A-E13B-0A0E-261715337137}.wem"
      },
      {
       "Id": "492229563",
@@ -333,14 +338,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-025.wav",
-      "CachePath": "D1/{D13EF975-BA47-D7B9-C99F-468362CF26F1}.wem"
+      "CachePath": "A7/{A7575383-A51F-2870-38AF-9CE4C16651E3}.wem"
      },
      {
       "Id": "494890752",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music1_woodwinds.wav",
+      "Path": "Media/494890752.wem",
       "CachePath": "72/{72BCA0F0-9D6B-6B09-7DD8-F1EB5AE0F54E}.wem"
      },
      {
@@ -349,7 +355,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-004.wav",
-      "CachePath": "D7/{D71EACEB-6F68-4E7F-26D2-89F9AB7209FE}.wem"
+      "CachePath": "F3/{F3C8DAD1-955A-FC5B-7CD5-7B4E064D7DA2}.wem"
      },
      {
       "Id": "497961258",
@@ -357,7 +363,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-008.wav",
-      "CachePath": "4D/{4DB4D63F-D443-03FA-040C-BD4C5FF628B2}.wem"
+      "CachePath": "A4/{A4068E2B-3293-E916-EEBE-2AA627DDDC66}.wem"
      },
      {
       "Id": "512450421",
@@ -365,14 +371,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-014.wav",
-      "CachePath": "1C/{1C7497EA-E7A5-29AD-76AC-45CBC54CE4C2}.wem"
+      "CachePath": "A7/{A7EA9DF0-9CF2-70F1-5D87-E76729CF2625}.wem"
      },
      {
       "Id": "514974415",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music2_strings.wav",
+      "Path": "Media/514974415.wem",
       "CachePath": "74/{74BE43DC-CE34-27B9-36A6-7497F8E5DDB4}.wem"
      },
      {
@@ -389,7 +396,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-008.wav",
-      "CachePath": "14/{141362F2-D0B8-F384-07C4-81E0DA09D2A9}.wem"
+      "CachePath": "11/{115572F8-90D5-9CDE-ACFB-A4E5B2A9E178}.wem"
      },
      {
       "Id": "532076712",
@@ -397,22 +404,24 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_ship_rudder-004.wav",
-      "CachePath": "E6/{E6778922-8B17-CE24-8EE2-F77654A3B3C4}.wem"
+      "CachePath": "4A/{4A9CEA12-FF24-7A71-F84F-7AE79631E2E6}.wem"
      },
      {
       "Id": "575363412",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music1_drums.wav",
+      "Path": "Media/575363412.wem",
       "CachePath": "FF/{FF79FF4F-ADEE-959B-A549-C237693AB056}.wem"
      },
      {
       "Id": "594769846",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music2_woodwinds.wav",
+      "Path": "Media/594769846.wem",
       "CachePath": "7E/{7E42F8DE-F316-DEDB-55B0-0C519B27657D}.wem"
      },
      {
@@ -421,7 +430,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-010.wav",
-      "CachePath": "09/{0920FD1F-E920-08D1-1A33-7EAF8B11196A}.wem"
+      "CachePath": "C4/{C4A490A6-6A01-F9FC-969E-C02D4A1DAFE5}.wem"
      },
      {
       "Id": "602735421",
@@ -429,7 +438,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_bottle_destroy-002.wav",
-      "CachePath": "0D/{0D3054B7-3684-38D7-132F-5C36DEAC1E72}.wem"
+      "CachePath": "76/{7655F34C-790B-06ED-BD77-4EA105CBA7C9}.wem"
      },
      {
       "Id": "658855965",
@@ -437,7 +446,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-002.wav",
-      "CachePath": "37/{374EDD4B-01AB-59F1-1F0B-71AC1A209567}.wem"
+      "CachePath": "FB/{FB3AE6BD-10E2-163E-F33B-C663D1F19E6D}.wem"
      },
      {
       "Id": "661502711",
@@ -445,7 +454,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-003.wav",
-      "CachePath": "F5/{F50CDDD7-49B9-9838-3E19-2EEA1DC890FE}.wem"
+      "CachePath": "4E/{4E02070A-FD0C-3864-DE2F-48D86DD9338A}.wem"
      },
      {
       "Id": "668883685",
@@ -453,7 +462,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-013.wav",
-      "CachePath": "E3/{E390A4AD-74A9-5A54-F0B9-0C700133DA3A}.wem"
+      "CachePath": "55/{556A8676-F59B-88CD-9489-B385BFB4611C}.wem"
      },
      {
       "Id": "693359385",
@@ -461,7 +470,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_ship_rudder-001.wav",
-      "CachePath": "48/{483A5ECF-DFE5-5D25-10DB-CF76F3773AF6}.wem"
+      "CachePath": "42/{420B4BDD-80C0-5946-74FE-093AB7035255}.wem"
      },
      {
       "Id": "706684736",
@@ -469,7 +478,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-009.wav",
-      "CachePath": "84/{847E75F6-1D5B-DDBB-FA96-A0DBC3515A18}.wem"
+      "CachePath": "E1/{E16FC62D-A254-F5F5-4D01-37530AD2D6BC}.wem"
      },
      {
       "Id": "743097067",
@@ -477,14 +486,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-009.wav",
-      "CachePath": "27/{27BF3602-5D47-82F8-5690-A384538CFFE6}.wem"
+      "CachePath": "64/{645FBBCC-EF82-A048-184F-44C37A54BC48}.wem"
      },
      {
       "Id": "745055315",
       "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
+      "Streaming": "true",
+      "Location": "Loose",
       "ShortName": "16bit_music2_choir.wav",
+      "Path": "Media/745055315.wem",
       "CachePath": "29/{29B565FE-F80C-2AFC-CEF5-EA556FD6A5B8}.wem"
      },
      {
@@ -493,7 +503,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-005.wav",
-      "CachePath": "36/{36807487-9F01-326F-5EB9-6A7F5BFCAAC1}.wem"
+      "CachePath": "2E/{2E740A63-3BE1-656F-3E33-421EE428370A}.wem"
      },
      {
       "Id": "780209697",
@@ -501,7 +511,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_swoosh-004.wav",
-      "CachePath": "FE/{FEE357C1-B0F8-B1AB-461D-BD51EFADBAAF}.wem"
+      "CachePath": "51/{51191D98-153C-B2B9-E01A-B5D012BE2925}.wem"
      },
      {
       "Id": "814470038",
@@ -509,7 +519,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-020.wav",
-      "CachePath": "49/{496215F8-E81B-ECB8-EB7F-9B60BB45226A}.wem"
+      "CachePath": "BD/{BD791FB9-C870-B3ED-4190-328FBA98693A}.wem"
      },
      {
       "Id": "869866462",
@@ -517,7 +527,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_battle_shout-002.wav",
-      "CachePath": "55/{55868F20-66A0-7871-7392-4C37593C556B}.wem"
+      "CachePath": "18/{18A52ABC-DD04-EC6D-0E58-7A7509F802FC}.wem"
      },
      {
       "Id": "904969000",
@@ -525,7 +535,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_ship-003.wav",
-      "CachePath": "BD/{BD4B3F26-C990-0B2D-5255-91D7737A26E8}.wem"
+      "CachePath": "77/{7734BEE7-1FD9-DA60-9225-B2A4F872139E}.wem"
      },
      {
       "Id": "932142228",
@@ -533,7 +543,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-012.wav",
-      "CachePath": "C2/{C213B3A9-0D9D-C654-0C82-49C97E639182}.wem"
+      "CachePath": "83/{83957DEA-D9B6-E664-0FB1-3BE4B8864D15}.wem"
      },
      {
       "Id": "951407262",
@@ -541,7 +551,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-017.wav",
-      "CachePath": "02/{02860D62-715A-A4BF-13DD-A61500D0FF74}.wem"
+      "CachePath": "F6/{F650809A-ECBA-AD29-AD87-37A7602CA081}.wem"
      },
      {
       "Id": "958448697",
@@ -549,7 +559,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-011.wav",
-      "CachePath": "6F/{6FCB2CAE-662A-EC05-A1F9-19A881A17AFF}.wem"
+      "CachePath": "C4/{C4DB63BB-072D-A56D-7EAD-C74449B3DECF}.wem"
      },
      {
       "Id": "962543201",
@@ -557,7 +567,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-005.wav",
-      "CachePath": "2A/{2A6D2362-373B-0B01-C66B-D6C59DD60F4D}.wem"
+      "CachePath": "88/{88C4C16B-EC32-E71A-00A1-804B023D8081}.wem"
      },
      {
       "Id": "1037301416",
@@ -565,7 +575,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_cannon_impact_water-003.wav",
-      "CachePath": "BA/{BA54FC73-8091-774A-FEB2-7B518246F5D4}.wem"
+      "CachePath": "BD/{BDC50062-4F64-4990-CB52-72A2EEEE1889}.wem"
      },
      {
       "Id": "1066782567",
@@ -573,7 +583,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-024.wav",
-      "CachePath": "F6/{F65364B4-EF26-777A-91CC-E1DFD48E1567}.wem"
+      "CachePath": "DA/{DA271296-208E-ECC5-88F3-DD1790F5C55C}.wem"
      },
      {
       "Id": "1070646873",
@@ -581,7 +591,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "16bit_sword_impact-003.wav",
-      "CachePath": "6B/{6B3928E1-86F9-0878-AD0B-590F16E7776D}.wem"
+      "CachePath": "B0/{B06F24CD-F8C4-9E84-B8C9-DB3CDCAC58EA}.wem"
      }
     ],
     "Events": [
@@ -929,6 +939,6 @@
     ]
    }
   ],
-  "FileHash": "{F98CF82A-BEE3-4249-B7CB-CD3B129629F9}"
+  "FileHash": "{AF3C3230-B335-F90B-8EEB-6A815DB5B8BA}"
  }
 }
