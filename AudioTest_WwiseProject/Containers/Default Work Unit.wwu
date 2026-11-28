@@ -4,6 +4,9 @@
 		<WorkUnit Name="Default Work Unit" ID="{2411B3BE-776A-4C13-84AF-D6C79E92B705}" PersistMode="Standalone">
 			<ChildrenList>
 				<RandomSequenceContainer Name="BottleBreak" ID="{F3D1AFD1-EE00-46AC-9D58-567A9BF6B4DD}" ShortID="755910061">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -60,6 +63,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="ShipRudder" ID="{2E399470-A585-4D69-A034-D7C86CB782C8}" ShortID="780306436">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -160,6 +166,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="CannonImpactWater" ID="{8CA757F2-8345-4EBE-B1C7-A1D2EAE5B6CA}" ShortID="388031410">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -304,6 +313,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="CannonImpactShip" ID="{B1162484-AFAF-4BAC-B44B-0E194A9B4ABD}" ShortID="726194823">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -382,6 +394,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="SwordSwoosh" ID="{E02863A3-8992-41C0-A54A-F3CE20A13A9E}" ShortID="677158554">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -548,6 +563,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="BattleShout" ID="{817B87FD-94C3-4976-AE48-77F889581DD6}" ShortID="1029627950">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -802,6 +820,9 @@
 					</ChildrenList>
 				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="SwordImpact" ID="{9F4040A8-D0D6-4E6A-9748-ACE3DADFE5E3}" ShortID="634272221">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -1365,6 +1386,7 @@
 				</RandomSequenceContainer>
 				<PropertyContainer Name="AmbientTavern" ID="{4B40528C-FD3C-44BB-809C-FEAE6EA205DD}" ShortID="733079525">
 					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
 								<Value>-2</Value>
@@ -1409,6 +1431,9 @@
 					</ChildrenList>
 				</PropertyContainer>
 				<PropertyContainer Name="AmbientOceanWaves" ID="{84270763-97F8-4138-B11C-9A464983A693}" ShortID="317346796">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -1446,6 +1471,9 @@
 					</ChildrenList>
 				</PropertyContainer>
 				<PropertyContainer Name="AmbientShip" ID="{4ACA8177-88CC-4AFB-910C-AB08BBAABC6A}" ShortID="982068194">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -1483,6 +1511,9 @@
 					</ChildrenList>
 				</PropertyContainer>
 				<MusicPlaylistContainer Name="Music1" ID="{127C011E-716C-449F-B283-DFA46211C116}" ShortID="622582414">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
@@ -1766,6 +1797,9 @@
 					</ChildrenList>
 				</MusicPlaylistContainer>
 				<MusicPlaylistContainer Name="Music2" ID="{61CF7466-DA1B-4E3B-AB61-962BB0D558AA}" ShortID="506619465">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{AF39B2BB-DE1E-4056-ADBD-44A73288A834}"/>
